@@ -1,0 +1,12 @@
+data:
+  train_csv: data/train.csv
+  test_csv: data/test.csv
+  target: target
+  test_size: 0.2
+  random_state: 42
+
+model:
+  algo: xgb
+  random_state: 42
+
+artifacts: artifacts
